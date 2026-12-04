@@ -18,5 +18,8 @@
     "tags": [
         "Wagon"
     ],
+	"dependencies": [
+		"5837578"
+    ],
     "url": "https://modwerkstatt.com/downloads/tpf3/tragwagen-fuer-pa-behaelter"
 }
